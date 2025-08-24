@@ -7,3 +7,10 @@ yarn.lock
 .serverless/
 dist/
 .idea
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
